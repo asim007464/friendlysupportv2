@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --teal: #1F7A7A;
+  --teal-dark: #1a5f5f;
+  --blue: #6BAED6;
+  --green: #7FBF7F;
+  --grey: #F5F7F7;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-heading: var(--font-libre), Georgia, serif;
+  --font-sans: var(--font-open), system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  color: #2c3e50;
+}
+
+.font-heading {
+  font-family: var(--font-libre), Georgia, serif;
+}
+
+/* Subtle dot pattern */
+.pattern-dots {
+  background-image: radial-gradient(rgba(31, 122, 122, 0.08) 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  background-color: #F5F7F7;
 }
