@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import Footer from "@/components/Footer";
 import {
   ChatIcon,
   ShoppingIcon,
@@ -192,27 +193,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Footer – refined with more structure */}
-        <footer className="border-t border-[#1F7A7A]/10 bg-white">
-          <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="flex flex-col items-center justify-between gap-8 sm:flex-row">
-              <div>
-                <Logo size="md" />
-                <p className="mt-3 text-sm text-[#5a6575]">
-                  Home care support in Barnet & Enfield
-                </p>
-              </div>
-              <nav className="flex gap-10 text-sm font-medium text-[#5a6575]">
-                <Link href="/" className="transition-colors hover:text-[#1F7A7A]">Home</Link>
-                <Link href="/services" className="transition-colors hover:text-[#1F7A7A]">Services</Link>
-                <Link href="/contact" className="transition-colors hover:text-[#1F7A7A]">Contact</Link>
-              </nav>
-            </div>
-            <div className="mt-12 flex justify-center">
-              <span className="h-px w-24 bg-[#1F7A7A]/20" />
-            </div>
-          </div>
-        </footer>
+        <Footer />
       </main>
     </div>
   );
